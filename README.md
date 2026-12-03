@@ -1,28 +1,15 @@
 # Nathaniel Sebastian
 
-**Graduate software and applied AI engineer**
-
-Computer Science with Artificial Intelligence graduate from the University of Leeds (2:1). Based in Cardiff and open to London relocation and client travel.
-
-I build Python APIs, evidence-grounded AI tools and data pipelines. My focus is making systems easier to test, inspect and explain.
+I build evidence-grounded AI tools, Python APIs and automation for data review and reconciliation. I’m a Computer Science with Artificial Intelligence graduate from the University of Leeds, based in Cardiff and open to London relocation and client travel.
 
 [Portfolio — Future](https://future-nathaniel.pages.dev/) · [CV](https://future-nathaniel.pages.dev/cv/) · [LinkedIn](https://www.linkedin.com/in/nathaniel-sebastian-11a877301/) · [Email](mailto:nathannn.s04@gmail.com)
 
-## Selected projects
+## Featured projects
 
-| Project | What it demonstrates | Scope |
-| --- | --- | --- |
-| [Policy Copilot](https://github.com/NathS04/policy_copilot_submission) | Policy-document retrieval, evidence checks, abstention, evaluation and an audit workbench. | University dissertation; synthetic benchmark and a small public-guidance transfer study. |
-| [EventHub](https://github.com/NathS04/comp3011-cw1-api) | FastAPI backend with authentication, resource ownership, event/RSVP management, data provenance and automated tests. | University coursework; local setup and deployment configuration included. |
-| [Ledger Data Quality](https://github.com/NathS04/ledger-data-quality) | Python/SQL ingestion, validation, reconciliation and exception reporting in SQLite. | Personal project using synthetic financial transactions. |
-| [Search Engine Tool](https://github.com/NathS04/comp3011-cw2-api) | Web crawling, a positional inverted index, TF-IDF ranking, phrase search and offline tests. | University coursework; benchmark results apply to the documented local corpus and environment. |
+- **Policy Copilot** answers questions about policy documents with paragraph citations and abstains when evidence is insufficient. [Synthetic benchmark and audit examples](https://github.com/NathS04/policy_copilot_submission#run-and-inspect-the-evaluation)
+- **Invoice & PO Exception Desk** matches synthetic invoices to purchase orders, records reviewer decisions and exports approved items to a ledger. [Two-repository quickstart and replay evidence](https://github.com/NathS04/invoice-po-exception-desk#quickstart--invoice-desk-to-ledger)
+- **Ledger Data Quality** loads synthetic financial exports into SQLite and produces data-quality, reconciliation and exception reports. [Run commands and sample outputs](https://github.com/NathS04/ledger-data-quality#run-and-inspect-the-controls)
+- **EventHub** is a FastAPI coursework project for managing events and RSVPs with authentication, ownership checks and import provenance. [API and test commands](https://github.com/NathS04/comp3011-cw1-api#run-the-api-and-tests)
+- **Delikatesy Miś** is an independent retail website refresh with a bilingual shopping guide and Cardiff-time visit planner, following a paid 2023 client delivery. [Three-version case study](https://github.com/NathS04/delikatesy-mis-retail-preview/blob/main/portfolio/CASE_STUDY.md)
 
-Each repository includes setup instructions and evidence for its claims. Academic prototypes and synthetic-data demonstrations are labelled explicitly.
-
-## Technical focus
-
-- **Software and data:** Python, SQL, FastAPI, PostgreSQL, SQLite and pandas.
-- **Applied AI:** retrieval-augmented generation, information retrieval and evaluation.
-- **Delivery:** requirements, documentation, pytest, Git and GitHub Actions.
-
-Open to graduate and junior opportunities in software engineering, applied AI and solutions engineering.
+I’m interested in graduate roles in applied AI, software engineering and automation.
