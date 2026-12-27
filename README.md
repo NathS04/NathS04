@@ -1,15 +1,19 @@
 # Nathaniel Sebastian
 
-I build evidence-grounded AI tools, Python APIs and automation for data review and reconciliation. I’m a Computer Science with Artificial Intelligence graduate from the University of Leeds, based in Cardiff and open to London relocation and client travel.
+I founded [Matrix Landing](https://github.com/NathS04/matrix-landing-preview) to help Shopify teams spot gaps between customer messages and refund records.
 
-[Portfolio — Future](https://future-nathaniel.pages.dev/) · [CV](https://future-nathaniel.pages.dev/cv/) · [LinkedIn](https://www.linkedin.com/in/nathaniel-sebastian-11a877301/) · [Email](mailto:nathannn.s04@gmail.com)
+[Portfolio](https://future-nathaniel.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/nathaniel-sebastian-11a877301/) · [CV](https://future-nathaniel.pages.dev/cv/)
 
-## Featured projects
+## Can a correct refund still go wrong?
 
-- **Policy Copilot** answers questions about policy documents with paragraph citations and abstains when evidence is insufficient. [Synthetic benchmark and audit examples](https://github.com/NathS04/policy_copilot_submission#run-and-inspect-the-evaluation)
-- **Invoice & PO Exception Desk** matches synthetic invoices to purchase orders, records reviewer decisions and exports approved items to a ledger. [Two-repository quickstart and replay evidence](https://github.com/NathS04/invoice-po-exception-desk#quickstart--invoice-desk-to-ledger)
-- **Ledger Data Quality** loads synthetic financial exports into SQLite and produces data-quality, reconciliation and exception reports. [Run commands and sample outputs](https://github.com/NathS04/ledger-data-quality#run-and-inspect-the-controls)
-- **EventHub** is a FastAPI coursework project for managing events and RSVPs with authentication, ownership checks and import provenance. [API and test commands](https://github.com/NathS04/comp3011-cw1-api#run-the-api-and-tests)
-- **Delikatesy Miś** is an independent retail website refresh with a bilingual shopping guide and Cardiff-time visit planner, following a paid 2023 client delivery. [Three-version case study](https://github.com/NathS04/delikatesy-mis-retail-preview/blob/main/portfolio/CASE_STUDY.md)
+At 10:02, a shopper is told their £48 refund is complete. The payment succeeds at 10:04. The final balance looks right, but the message went out two minutes early.
 
-I’m interested in graduate roles in applied AI, software engineering and automation.
+[**Read the one-page Matrix Landing review →**](https://github.com/NathS04/matrix-landing-preview/blob/main/Matrix-Landing-Agency-Sample.pdf) · Fictional example
+
+## Selected work
+
+- **[Invoice & PO Exception Desk](https://github.com/NathS04/invoice-po-exception-desk) and [Ledger Data Quality](https://github.com/NathS04/ledger-data-quality)** — I connected invoice review to a Python and SQLite ledger. [Replaying the same approved batch](https://github.com/NathS04/invoice-po-exception-desk/blob/main/portfolio-ledger/verification.json) left the synthetic ledger at 10,151 entries. No duplicate appeared.
+- **[Policy Copilot](https://github.com/NathS04/policy_copilot_submission#run-and-inspect-the-evaluation)** — For my Leeds dissertation, I tested when a question-answering system should cite a policy paragraph and when it should decline to answer.
+- **[Delikatesy Miś](https://github.com/NathS04/delikatesy-mis-retail-preview/blob/main/portfolio/CASE_STUDY.md)** — I delivered a website for a Cardiff grocer in 2023. My independent redesign shows how shoppers can plan a visit and build a bilingual shopping list.
+
+I’m a Computer Science with Artificial Intelligence graduate from the University of Leeds. Based in Cardiff, I’m open to software engineering and applied AI roles, including relocation to London.
